@@ -1,0 +1,48 @@
+{
+  "agents": [
+    {
+      "name": "Syed Ali Raza",
+      "role": "Senior Property Consultant",
+      "intro": "Guides families and investors through verified residential options across Karachi, Islamabad and Lahore.",
+      "photo": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "name": "Ahmed Raza",
+      "role": "Sales & Investment Advisor",
+      "intro": "Focuses on sale inventory, investment timing and clear buyer communication from inquiry to visit.",
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "name": "Usman Karim",
+      "role": "Rent Specialist",
+      "intro": "Helps tenants compare budgets, locations and daily access before shortlisting rent-ready properties.",
+      "photo": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "name": "Hassan Shah",
+      "role": "Commercial Property Consultant",
+      "intro": "Handles shops, offices and commercial requirements with attention to footfall, access and visibility.",
+      "photo": "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?auto=format&fit=crop&w=900&q=80"
+    }
+  ],
+  "guides": [
+    {
+      "category": "Buying Guide",
+      "title": "How to Choose the Right Property in Pakistan",
+      "excerpt": "Start with location strength, documentation, daily access and resale potential before comparing final prices.",
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "category": "Verified Listings",
+      "title": "Why a Verified Listing Saves Buyer Time",
+      "excerpt": "Clear listing data helps serious buyers avoid repeated calls, unclear pricing and unnecessary site visits.",
+      "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "category": "Market Advice",
+      "title": "Rent vs Buy: What Makes More Sense in Today's Market",
+      "excerpt": "The right answer depends on budget stability, holding period, family plans and the property's location profile.",
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80"
+    }
+  ]
+}

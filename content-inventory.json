@@ -1,0 +1,491 @@
+{
+  "source": "https://bismillah-associates.wizora.studio",
+  "context": "Demo portal for presentation use. All property records, availability, photos, staff profiles and verification flags are sample data pending client confirmation.",
+  "agency": {
+    "name": "Bismillah Associates",
+    "tagline": "Real Estate & Property Consultants",
+    "whatsappDisplay": "+92 333 3243032",
+    "whatsappLinkNumber": "923333243032",
+    "email": "alsyedinbox@gmail.com",
+    "address": "X448+3GV, Gulshan-e-Kaneez Fatima, Gulzar E Hijri Scheme 33, Karachi, Pakistan",
+    "officeCoordinates": {
+      "latitude": 24.9563,
+      "longitude": 67.1531
+    },
+    "logoPath": "/ba-logo.png"
+  },
+  "city": "Karachi, Pakistan",
+  "services": [
+    "Rent",
+    "Sale",
+    "Investment guidance"
+  ],
+  "routes": [
+    "/",
+    "/properties",
+    "/map",
+    "/contact",
+    "/admin"
+  ],
+  "enquiries": {
+    "phone": "tel:+923333243032",
+    "email": "mailto:alsyedinbox@gmail.com",
+    "whatsapp": "https://wa.me/923333243032",
+    "forms": "Contact and detail forms store demo leads in browser localStorage only. No remote submission endpoint.",
+    "agents": "Shared agency WhatsApp"
+  },
+  "claimsForClientReview": [
+    "30+ Years Market Experience",
+    "1200+ Monthly Property Deals",
+    "2x Rent & Sale Properties",
+    "100% Verified Listings",
+    "Fast WhatsApp Response",
+    "Trusted Rent & Sale Experts"
+  ],
+  "agents": [
+    {
+      "name": "Syed Ali Raza",
+      "role": "Senior Property Consultant",
+      "intro": "Guides families and investors through verified residential options across Karachi's established neighborhoods.",
+      "photo": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "name": "Ahmed Raza",
+      "role": "Sales & Investment Advisor",
+      "intro": "Focuses on sale inventory, investment timing and clear buyer communication from inquiry to visit.",
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "name": "Usman Karim",
+      "role": "Rent Specialist",
+      "intro": "Helps tenants compare budgets, locations and daily access before shortlisting rent-ready properties.",
+      "photo": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "name": "Hassan Shah",
+      "role": "Commercial Property Consultant",
+      "intro": "Handles shops, offices and commercial requirements with attention to footfall, access and visibility.",
+      "photo": "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?auto=format&fit=crop&w=900&q=80"
+    }
+  ],
+  "guides": [
+    {
+      "category": "Buying Guide",
+      "title": "How to Choose the Right Property in Karachi",
+      "excerpt": "Start with location strength, documentation, daily access and resale potential before comparing final prices.",
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "category": "Verified Listings",
+      "title": "Why a Verified Listing Saves Buyer Time",
+      "excerpt": "Clear listing data helps serious buyers avoid repeated calls, unclear pricing and unnecessary site visits.",
+      "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "category": "Market Advice",
+      "title": "Rent vs Buy: What Makes More Sense in Today's Market",
+      "excerpt": "The right answer depends on budget stability, holding period, family plans and the property's location profile.",
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80"
+    }
+  ],
+  "guideFormat": "Excerpts only. Original Read More links went to /properties.",
+  "listings": [
+    {
+      "id": "apartment-gulshan-e-iqbal",
+      "title": "Executive Apartment in Gulshan-e-Iqbal",
+      "purpose": "Sale",
+      "type": "Apartment",
+      "price": 28500000,
+      "location": "Gulshan-e-Iqbal, Karachi",
+      "latitude": 24.918,
+      "longitude": 67.0971,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "area": "1,450 sq ft",
+      "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "description": "A well planned family apartment in a strong residential pocket, with bright rooms, secure access and quick connectivity to schools, markets and main roads.",
+      "features": [
+        "Lift access",
+        "Covered parking",
+        "Standby generator",
+        "Secure entrance"
+      ],
+      "featured": true,
+      "verified": true,
+      "soldOut": false,
+      "url": "https://bismillah-associates.wizora.studio/properties/apartment-gulshan-e-iqbal",
+      "currency": "PKR",
+      "status": "Available"
+    },
+    {
+      "id": "house-dha-phase-6",
+      "title": "500 Yard Designer House in DHA Phase 6",
+      "purpose": "Sale",
+      "type": "House",
+      "price": 165000000,
+      "location": "DHA Phase 6, Karachi",
+      "latitude": 24.7928,
+      "longitude": 67.0669,
+      "bedrooms": 5,
+      "bathrooms": 6,
+      "area": "500 sq yd",
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "description": "Premium owner-built residence with a refined layout, double height lounge, imported fittings and a calm street position in one of Karachi's strongest investment zones.",
+      "features": [
+        "Double height lounge",
+        "Servant quarter",
+        "Powder room",
+        "Modern kitchen"
+      ],
+      "featured": true,
+      "verified": true,
+      "soldOut": false,
+      "url": "https://bismillah-associates.wizora.studio/properties/house-dha-phase-6",
+      "currency": "PKR",
+      "status": "Available"
+    },
+    {
+      "id": "shop-tariq-road",
+      "title": "Main Road Retail Shop on Tariq Road",
+      "purpose": "Rent",
+      "type": "Shop",
+      "price": 320000,
+      "location": "Tariq Road, Karachi",
+      "latitude": 24.8716,
+      "longitude": 67.0605,
+      "bedrooms": 0,
+      "bathrooms": 1,
+      "area": "450 sq ft",
+      "image": "https://images.unsplash.com/photo-1604014237800-1c9102c219da?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1604014237800-1c9102c219da?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1601598851547-4302969d0614?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "description": "High visibility retail space suitable for established brands, clinics or service businesses that need dependable daily footfall.",
+      "features": [
+        "Main road frontage",
+        "Glass elevation",
+        "Washroom",
+        "Brand signage space"
+      ],
+      "featured": true,
+      "verified": true,
+      "soldOut": false,
+      "url": "https://bismillah-associates.wizora.studio/properties/shop-tariq-road",
+      "currency": "PKR",
+      "status": "Available"
+    },
+    {
+      "id": "office-shahra-e-faisal",
+      "title": "Corporate Office on Shahra-e-Faisal",
+      "purpose": "Rent",
+      "type": "Office",
+      "price": 550000,
+      "location": "Shahra-e-Faisal, Karachi",
+      "latitude": 24.861,
+      "longitude": 67.0504,
+      "bedrooms": 0,
+      "bathrooms": 3,
+      "area": "2,200 sq ft",
+      "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1497366412874-3415097a27e7?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "description": "Ready office floor with strong access, professional building management and a clean plan for teams that need a polished Karachi presence.",
+      "features": [
+        "Reception area",
+        "Conference room",
+        "Reserved parking",
+        "Backup power"
+      ],
+      "featured": false,
+      "verified": true,
+      "soldOut": false,
+      "url": "https://bismillah-associates.wizora.studio/properties/office-shahra-e-faisal",
+      "currency": "PKR",
+      "status": "Available"
+    },
+    {
+      "id": "portion-north-nazimabad",
+      "title": "First Floor Portion in North Nazimabad",
+      "purpose": "Rent",
+      "type": "Portion",
+      "price": 125000,
+      "location": "North Nazimabad, Karachi",
+      "latitude": 24.9373,
+      "longitude": 67.0414,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "area": "240 sq yd",
+      "image": "https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1565182999561-18d7dc61c393?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "description": "Clean family portion in a settled neighborhood with separate access, airy rooms and practical proximity to daily essentials.",
+      "features": [
+        "Separate entrance",
+        "Drawing room",
+        "Terrace",
+        "Family building"
+      ],
+      "featured": false,
+      "verified": true,
+      "soldOut": false,
+      "url": "https://bismillah-associates.wizora.studio/properties/portion-north-nazimabad",
+      "currency": "PKR",
+      "status": "Available"
+    },
+    {
+      "id": "flat-bahria-town-karachi",
+      "title": "Modern Flat in Bahria Town Karachi",
+      "purpose": "Sale",
+      "type": "Flat",
+      "price": 17800000,
+      "location": "Bahria Town Karachi",
+      "latitude": 25.0016,
+      "longitude": 67.3067,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "area": "1,050 sq ft",
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1560448075-bb485b067938?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1560185008-b033106af5c3?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "description": "Contemporary apartment option for buyers seeking gated community living, cleaner infrastructure and long-term rental demand.",
+      "features": [
+        "Community security",
+        "Balcony",
+        "Reserved parking",
+        "Family facilities"
+      ],
+      "featured": true,
+      "verified": true,
+      "soldOut": false,
+      "url": "https://bismillah-associates.wizora.studio/properties/flat-bahria-town-karachi",
+      "currency": "PKR",
+      "status": "Available"
+    },
+    {
+      "id": "plot-scheme-33",
+      "title": "West Open Plot in Scheme 33",
+      "purpose": "Sale",
+      "type": "Plot",
+      "price": 9200000,
+      "location": "Scheme 33, Karachi",
+      "latitude": 24.952,
+      "longitude": 67.1644,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "area": "120 sq yd",
+      "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "description": "Documented residential plot in an active development belt, suitable for building or medium-term holding.",
+      "features": [
+        "West open",
+        "Clear file",
+        "Boundary wall nearby",
+        "Growing demand zone"
+      ],
+      "featured": false,
+      "verified": true,
+      "soldOut": true,
+      "url": "https://bismillah-associates.wizora.studio/properties/plot-scheme-33",
+      "currency": "PKR",
+      "status": "Sold Out"
+    },
+    {
+      "id": "house-pechs",
+      "title": "Renovated House in PECHS",
+      "purpose": "Rent",
+      "type": "House",
+      "price": 275000,
+      "location": "PECHS, Karachi",
+      "latitude": 24.8691,
+      "longitude": 67.0625,
+      "bedrooms": 4,
+      "bathrooms": 5,
+      "area": "300 sq yd",
+      "image": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "description": "Well maintained independent house with upgraded interiors and central access for families that value convenience.",
+      "features": [
+        "Independent entrance",
+        "Renovated kitchen",
+        "Car parking",
+        "Servant space"
+      ],
+      "featured": false,
+      "verified": true,
+      "soldOut": true,
+      "url": "https://bismillah-associates.wizora.studio/properties/house-pechs",
+      "currency": "PKR",
+      "status": "Sold Out"
+    },
+    {
+      "id": "apartment-clifton",
+      "title": "Sea Breeze Apartment in Clifton",
+      "purpose": "Sale",
+      "type": "Apartment",
+      "price": 52000000,
+      "location": "Clifton, Karachi",
+      "latitude": 24.8156,
+      "longitude": 67.0299,
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "area": "1,900 sq ft",
+      "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "description": "A polished apartment in Clifton with premium finishes, generous room sizes and a location profile that supports strong resale demand.",
+      "features": [
+        "Balcony",
+        "High speed lift",
+        "Reserved parking",
+        "Building security"
+      ],
+      "featured": true,
+      "verified": true,
+      "soldOut": false,
+      "url": "https://bismillah-associates.wizora.studio/properties/apartment-clifton",
+      "currency": "PKR",
+      "status": "Available"
+    },
+    {
+      "id": "shop-saddar",
+      "title": "Commercial Shop in Saddar Market",
+      "purpose": "Sale",
+      "type": "Shop",
+      "price": 36000000,
+      "location": "Saddar, Karachi",
+      "latitude": 24.8615,
+      "longitude": 67.0099,
+      "bedrooms": 0,
+      "bathrooms": 1,
+      "area": "380 sq ft",
+      "image": "https://images.unsplash.com/photo-1567767292278-a4f21aa2d36e?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1567767292278-a4f21aa2d36e?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1516156008625-3a9d6067fab5?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "description": "Compact commercial investment in a busy trading district with strong footfall and practical access for customers.",
+      "features": [
+        "Busy market",
+        "Rental potential",
+        "Front shutter",
+        "Utility connections"
+      ],
+      "featured": false,
+      "verified": true,
+      "soldOut": true,
+      "url": "https://bismillah-associates.wizora.studio/properties/shop-saddar",
+      "currency": "PKR",
+      "status": "Sold Out"
+    },
+    {
+      "id": "office-gulistan-e-johar",
+      "title": "Flexible Office in Gulistan-e-Johar",
+      "purpose": "Rent",
+      "type": "Office",
+      "price": 210000,
+      "location": "Gulistan-e-Johar, Karachi",
+      "latitude": 24.9275,
+      "longitude": 67.1397,
+      "bedrooms": 0,
+      "bathrooms": 2,
+      "area": "1,350 sq ft",
+      "image": "https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "description": "Practical office space for software houses, call centers or service teams looking for strong access in Johar.",
+      "features": [
+        "Open work area",
+        "Manager room",
+        "Kitchenette",
+        "Easy commute"
+      ],
+      "featured": false,
+      "verified": true,
+      "soldOut": false,
+      "url": "https://bismillah-associates.wizora.studio/properties/office-gulistan-e-johar",
+      "currency": "PKR",
+      "status": "Available"
+    },
+    {
+      "id": "house-malir-cantt",
+      "title": "Secure Family House in Malir Cantt",
+      "purpose": "Sale",
+      "type": "House",
+      "price": 72000000,
+      "location": "Malir Cantt, Karachi",
+      "latitude": 24.8976,
+      "longitude": 67.1934,
+      "bedrooms": 4,
+      "bathrooms": 5,
+      "area": "350 sq yd",
+      "image": "https://images.unsplash.com/photo-1598228723793-52759bba239c?auto=format&fit=crop&w=1200&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1598228723793-52759bba239c?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1615874694520-474822394e73?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "description": "Secure family residence with calm surroundings, strong community profile and excellent access to airport and eastern corridors.",
+      "features": [
+        "Secure community",
+        "Lawn",
+        "Car porch",
+        "Quality construction"
+      ],
+      "featured": true,
+      "verified": true,
+      "soldOut": false,
+      "url": "https://bismillah-associates.wizora.studio/properties/house-malir-cantt",
+      "currency": "PKR",
+      "status": "Available"
+    }
+  ],
+  "originalShowcase": [
+    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=88",
+    "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=88",
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=88"
+  ],
+  "photoReview": {
+    "shop-tariq-road": "Residential terrace, clothing and cart",
+    "shop-saddar": "Living room, facade and aerial housing",
+    "plot-scheme-33": "Field, canyon road and forest",
+    "house-malir-cantt": "Different exteriors",
+    "house-dha-phase-6": "Different exteriors",
+    "all": "Unsplash stock throughout. Verify all locations and replace with approved site photos and confirmed portraits before launch."
+  }
+}

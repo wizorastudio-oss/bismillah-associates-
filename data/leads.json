@@ -1,0 +1,29 @@
+﻿[
+  {
+    "id": "lead-demo-1",
+    "name": "Ayesha Khan",
+    "phone": "+92 300 1112233",
+    "propertyTitle": "Luxury 2-Bed Apartment in Bahria Town Karachi",
+    "message": "Need a family apartment for 4 guests from Friday to Sunday. Please confirm availability.",
+    "date": "2026-06-24",
+    "status": "New"
+  },
+  {
+    "id": "lead-demo-2",
+    "name": "Hamza Siddiqui",
+    "phone": "0321 4445566",
+    "propertyTitle": "Executive Apartment with Parking",
+    "message": "Looking for a monthly furnished stay with parking and WiFi.",
+    "date": "2026-06-23",
+    "status": "Confirmed"
+  },
+  {
+    "id": "lead-demo-3",
+    "name": "Sana Rauf",
+    "phone": "+92 333 9080706",
+    "propertyTitle": "Family Vacation Home Near Bahria Town",
+    "message": "Please share rates for one week for 6 guests and check-in options.",
+    "date": "2026-06-22",
+    "status": "Completed"
+  }
+]
